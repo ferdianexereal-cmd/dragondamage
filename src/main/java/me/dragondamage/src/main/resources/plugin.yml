@@ -1,0 +1,6 @@
+
+name: DragonDamage
+version: 1.0
+main: me.dragondamage.DragonDamage
+api-version: '1.21'
+author: Developer
